@@ -8,7 +8,7 @@ Autor: Emilio Fresnadillo
 
 Fecha: 14 de diciembre de 2026
 
-![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
+![Musical Canvas y Calzada de Voces](./portada%20.png)
 
 
 
@@ -51,7 +51,8 @@ transformando al espectador en parte activa de la creación artística.
 ## Uso de inteligencia artificial
 
 Se ha utilizado ChatGPT como herramienta de apoyo para la selección
-de los casos y la búsqueda de fuentes.
+de los casos, la búsqueda de fuentes y la generación
+de la imagen de portada.
 
 ### Referencias y Bibliografía
 
@@ -60,4 +61,10 @@ de los casos y la búsqueda de fuentes.
 
 ----
 
-Licencia: Material Creative Commons desarrollado bajo licencia CC BY-SA 4.0. Imágenes CC BY [Tubik studio](https://blog.tubikstudio.com/how-to-create-original-flat-illustrations-designers-tips/) 
+## Licencia
+
+Este trabajo se publica bajo licencia
+[Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+
+**Imagen de portada:** generada mediante inteligencia artificial
+con ChatGPT (OpenAI, 2026).
