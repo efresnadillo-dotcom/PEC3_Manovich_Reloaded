@@ -10,7 +10,15 @@ Fecha: 14 de diciembre de 2026
 
 ![Musical Canvas y Calzada de Voces](./portada%20.png)
 
+## Índice
 
+1. [Planteamiento](#planteamiento)
+2. [Caso 1. Musical Canvas](#musical-canvas)
+3. [Caso 2. Calzada de Voces](#calzada-de-voces)
+4. [Conclusiones](#conclusiones)
+5. [Uso de inteligencia artificial](#uso-de-inteligencia-artificial)
+6. [Referencias y bibliografía](#referencias-y-bibliografía)
+7. [Licencia](#licencia)
 
 ## Planteamiento
 
@@ -54,7 +62,7 @@ Se ha utilizado ChatGPT como herramienta de apoyo para la selección
 de los casos, la búsqueda de fuentes y la generación
 de la imagen de portada.
 
-### Referencias y Bibliografía
+## Referencias y bibliografía
 
 * Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
 
