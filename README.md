@@ -3,10 +3,10 @@
 ### Recurso de aprendizaje de Cultura Digital 
 
 
-Autor: 
+Autor: Emilio Fresnadillo
 
 
-Fecha: 
+Fecha: 14 de diciembre de 2026
 
 ![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
 
@@ -14,20 +14,44 @@ Fecha:
 
 ## Planteamiento
 
+### ¿Cómo suena un dibujo? ¿Cómo se ve una voz?
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+He elegido ambos casos porque me resulta curioso cómo el software nos
+permite escuchar lo que dibujamos y visualizar lo que decimos,
+transformando al espectador en parte activa de la creación artística.
 
+## Redescubriendo la hibridación. Caso 1
 
-## Re-descubriendo la hibridacion: Caso 1
+### Musical Canvas
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+**Autor:** Simon Doury
 
+**Año:** 2024
 
+**Ámbito:** Arte digital, inteligencia artificial y composición musical.
 
-## Re-descubriendo la hibridacion: Caso 2
+[Explorar Musical Canvas](https://artsandculture.google.com/experiment/musical-canvas/6AF2kMdrQhI4tQ?hl=es)
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+## Redescubriendo la hibridación. Caso 2
 
+### Calzada de Voces
+
+**Autor:** Rafael Lozano-Hemmer
+
+**Año:** 2026
+
+**Ámbito:** Arte interactivo, sonido e iluminación.
+
+[Explorar Calzada de Voces](https://www.lozano-hemmer.com/voice_path.php)
+
+## Conclusiones
+
+*En elaboración.*
+
+## Uso de inteligencia artificial
+
+Se ha utilizado ChatGPT como herramienta de apoyo para la selección
+de los casos y la búsqueda de fuentes.
 
 ### Referencias y Bibliografía
 
