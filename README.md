@@ -101,6 +101,73 @@ Para mí, aquella hamburguesa en un columpio tenía un significado que iba mucho
 
 [Explorar Calzada de Voces](https://www.lozano-hemmer.com/voice_path.php)
 
+| Participación del público | Representación luminosa |
+|:---:|:---:|
+| ![Visitantes participando en Calzada de Voces](https://www.lozano-hemmer.com/image_sets/voice_path/mexico_2026/voice_path_mexico_city_2026_jh_007.jpg) | ![Recorrido luminoso de Calzada de Voces](https://www.lozano-hemmer.com/image_sets/voice_path/mexico_2026/voice_path_mexico_city_2026_jh_012.jpg) |
+
+*Calzada de Voces (2026). Rafael Lozano-Hemmer. Museo de Arte Moderno, Ciudad de México. Fotografías de Jimmy Hamelin.*
+
+*Fuente: [Atelier Lozano-Hemmer](https://www.lozano-hemmer.com/voice_path.php). Licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).*
+
+### ¿Cómo se ve una voz?
+
+Siempre hemos podido escuchar nuestra voz, pero ¿alguna vez nos hemos preguntado qué aspecto tendría?
+
+Me resulta curioso imaginar la fuerza, la intensidad e incluso el color que podría asociar a mi propia voz. Me gustaría saber si sería capaz de sentirme identificado con su representación visual.
+
+Me parece especialmente bonito poder formar parte de una obra colectiva mediante algo tan personal como la voz. Algo que habitualmente solo podemos escuchar y cuya apariencia únicamente podemos imaginar.
+
+### Rafael Lozano-Hemmer. Entre la ciencia y el arte
+
+Rafael Lozano-Hemmer nació en Ciudad de México en 1967 y se licenció en Química Física en 1989 en la Universidad Concordia de Montreal, Canadá.
+
+En una [entrevista realizada por Alejandro Cabrera en 2012](https://www.youtube.com/watch?v=IBL6imnolEk&t=39s), el artista explica cómo, a pesar de su formación científica, estuvo rodeado de escritores, coreógrafos y compositores que despertaron su interés por el mundo artístico.
+
+En el [minuto 01:03 de la entrevista](https://www.youtube.com/watch?v=IBL6imnolEk&t=63s), Lozano-Hemmer explica que su papel como artista consiste en integrar diferentes medios para crear una obra.
+
+Otro momento especialmente interesante aparece en el [minuto 03:50](https://www.youtube.com/watch?v=IBL6imnolEk&t=230s), cuando afirma que considera a las máquinas como colaboradoras del proceso creativo.
+
+Considero que una máquina puede convertirse en una colaboradora artística, ya que puede impulsarnos a explorar caminos creativos a los que difícilmente llegaríamos por nosotros mismos.
+
+**Recursos complementarios**
+
+- [Biografía oficial de Rafael Lozano-Hemmer](https://www.lozano-hemmer.com/bio.php)
+- [Entrevista completa a Rafael Lozano-Hemmer (2012)](https://www.youtube.com/watch?v=IBL6imnolEk)
+
+### De la voz a la luz
+
+Según la [ficha oficial de Calzada de Voces](https://www.lozano-hemmer.com/voice_path.php), esta instalación audiovisual fue presentada en 2026 en el Museo de Arte Moderno de Ciudad de México.
+
+La obra está formada por cientos de focos LED, altavoces, intercomunicadores y un software desarrollado específicamente para la instalación.
+
+Los visitantes pueden grabar mensajes mediante dos intercomunicadores situados en los extremos del recorrido. El software procesa la señal sonora y transforma sus variaciones de intensidad en pulsaciones luminosas.
+
+Cada nueva participación desplaza las grabaciones anteriores a lo largo del camino, creando una memoria colectiva que se renueva constantemente.
+
+Cuando nadie participa, la instalación utiliza grabaciones históricas procedentes de la Fonoteca Nacional de México.
+
+### Calzada de Voces bajo las gafas de Manovich
+
+Si las luces estuvieran programadas previamente y simplemente acompañaran unas voces grabadas, para mí la obra perdería gran parte de su significado.
+
+Lo que realmente me resulta interesante es esa conexión directa que se establece entre el visitante y la instalación. Poder formar parte de la obra y observar cómo algo tan personal como mi propia voz interactúa con el espacio que me rodea.
+
+Me imagino hablando, cambiando la intensidad de mi voz o haciendo pequeñas pausas para observar cómo responde la iluminación. En cierto modo, estaría viendo una parte de mí mismo representada en la obra.
+
+Es precisamente en esta relación donde encuentro el sentido de la hibridación que plantea Manovich (2013, cap. 3). La voz adquiere una nueva función, ya que, además de permitirnos comunicar un mensaje, se convierte en una interfaz mediante la cual podemos intervenir en la iluminación del espacio.
+
+Para mí, la esencia de esta obra reside en que el espectador tiene la capacidad de transformarla con su propia participación.
+
+### Una metáfora de la vida
+
+Uno de los aspectos que más me llama la atención de esta instalación es el carácter efímero de nuestra participación.
+
+El hecho de que nuestra voz vaya desplazándose de un foco a otro hasta terminar desapareciendo me recuerda a las diferentes etapas de la vida. Cada nueva participación hace que las anteriores avancen, dejando espacio a otras voces.
+
+También encuentro cierta similitud con el paso de las generaciones. Creo que nuestra voz puede convertirse, de alguna manera, en la voz de las generaciones siguientes. Todo aquello que decimos puede dejar huella en las personas que nos escuchan.
+
+¿Cuántas veces repetimos, casi sin darnos cuenta, expresiones que escuchábamos cuando éramos pequeños? Quizás nuestra voz termine desapareciendo, como sucede con las luces de esta instalación, pero parte de lo que hemos transmitido puede permanecer en los demás.
+
 ## Conclusiones
 
 *En elaboración.*
