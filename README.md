@@ -38,7 +38,38 @@ transformando al espectador en parte activa de la creación artística.
 
 **Ámbito:** Arte digital, inteligencia artificial y composición musical.
 
-[Explorar Musical Canvas](https://artsandculture.google.com/experiment/musical-canvas/6AF2kMdrQhI4tQ?hl=es)
+[Explorar Musical Canvas](https://artsandculture.google.com/experiment/musical-canvas/6AF2kMdrQhI4tQ?hl=es)  
+
+### ¿Cómo suena una hamburguesa en un columpio?
+
+Al mirar este dibujo, a mí me viene a la cabeza la sintonía de *Rugrats*. También me lo habría imaginado con una música parecida a la de la cabecera de *La banda del patio*.
+
+Dibujé esta hamburguesa para otro trabajo. Era la imagen de una aplicación en la que quería combinar la comida con una zona de juegos infantiles. A mí, ese columpio me recuerda a mi infancia. Por eso, antes de probar *Musical Canvas*, ya tenía una idea de cómo podía sonar.
+
+La primera música que escuché me sorprendió. No me disgustó, pero me pareció demasiado relajada para lo que tenía en mente. Yo no la habría elegido.
+
+### Tres versiones del mismo dibujo
+
+Pulsa cada imagen y después el botón ▶ para escuchar la música de esa versión.
+
+| Sin filtro | Pixelate | Old Film |
+| :---: | :---: | :---: |
+| [![Hamburguesa naranja en un columpio, con trazos negros definidos](./mc-sin-filtro.webp)](https://g.co/arts/AufPEHvnytnYfqzs8) | [![El mismo motivo con contornos escalonados y píxeles visibles](./mc-pixelate.webp)](https://g.co/arts/vnfZ3XaLJkKXtpFo9) | [![La hamburguesa en tonos sepia con el filtro Old Film en el editor](./mc-old-film.webp)](https://g.co/arts/S1TtCj2BiHdhXfRN7) |
+| [Escuchar sin filtro](https://g.co/arts/AufPEHvnytnYfqzs8) | [Escuchar Pixelate](https://g.co/arts/vnfZ3XaLJkKXtpFo9) | [Escuchar Old Film](https://g.co/arts/S1TtCj2BiHdhXfRN7) |
+
+*En la captura de Old Film se ve el tono sepia del editor. Al abrir el enlace, el pan vuelve a verse naranja, como muestra esta [captura de la vista compartida](./mc-old-film-enlace.webp).*
+
+Al escuchar las tres versiones, sí encontré una relación entre la música y el estilo de cada dibujo. Para mí, la que mejor encaja con su imagen es la pixelada. Después elegiría la de *Old Film* y, en último lugar, la primera. Creo que lo que más influyó en mi valoración de esa primera versión fue lo diferente que sonaba de lo que yo esperaba.
+
+### ¿Quién decide cómo suena una imagen?
+
+Siempre he pensado que, al mirar una fotografía o un dibujo, somos capaces de oír algo, aunque sea solo en nuestra cabeza. Me parece increíble poder escuchar ahora en voz alta una interpretación de lo que vemos.
+
+Si yo hubiera elegido la sintonía de *Rugrats* para acompañar el dibujo, habría sido por lo que me recuerda a mí. Puede que otra persona vea la misma hamburguesa y no encuentre ninguna relación con esa canción. Con *Musical Canvas*, recibo una propuesta y soy yo quien decide si me convence.
+
+¿Puede la herramienta acertar con lo que yo imaginaba? Creo que en parte sí. A veces veo un dibujo, escucho la música y pienso que podría sonar perfectamente así. Lo que me cuesta imaginar es que, solo con ver mi dibujo, pueda llegar a saber lo que significaba para mí aquel columpio.
+
+*Dibujo original de Emilio Fresnadillo, realizado para un trabajo anterior. Reproducción digital y pruebas de filtros. Música generada por [Musical Canvas](https://artsandculture.google.com/experiment/musical-canvas/6AF2kMdrQhI4tQ?hl=es), de Simon Doury (2024). Las impresiones sobre las tres versiones son personales.*
 
 ## Redescubriendo la hibridación. Caso 2
 
