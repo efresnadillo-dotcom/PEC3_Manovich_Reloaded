@@ -24,9 +24,25 @@ Fecha: 14 de diciembre de 2026
 
 ### ¿Cómo suena un dibujo? ¿Cómo se ve una voz?
 
-He elegido ambos casos porque me resulta curioso cómo el software nos
-permite escuchar lo que dibujamos y visualizar lo que decimos,
-transformando al espectador en parte activa de la creación artística.
+He elegido ambos casos porque me resulta curioso cómo el software nos permite escuchar lo que dibujamos y visualizar lo que decimos, transformando al espectador en parte activa de la creación artística.
+
+Para mí, uno de los aspectos más fascinantes de la hibridación es la posibilidad de dar voz a aquello que permanece en silencio o imaginar de qué color podría ser algo que habitualmente solo podemos escuchar.
+
+Gracias a la tecnología, podemos experimentar de otra manera aquello que ya conocemos y descubrir nuevas formas de expresión que hasta ahora solo podíamos imaginar.
+
+### ¿Qué diferencia la hibridación de la multimedia y la remediación?
+
+Para entender estos conceptos, vuelvo a mi dibujo de la hamburguesa en un columpio.
+
+- **Remediación.** Si utilizo un pincel digital para reproducir los trazos que realizaba sobre el papel, estoy trasladando una técnica tradicional a un entorno digital.
+
+- **Multimedia.** Si acompaño mi dibujo con la sintonía de *Rugrats*, estoy combinando dos medios que pueden funcionar de manera independiente.
+
+- **Hibridación.** Si utilizo mi propio dibujo para generar una composición musical, dibujar se convierte también en una forma de intervenir en la creación de música.
+
+Siguiendo las ideas de Lev Manovich (2013, cap. 3), entiendo la hibridación como un proceso mediante el cual el software permite combinar técnicas que anteriormente pertenecían a medios diferentes, dando lugar a nuevas formas de representación e interacción.
+
+En los dos casos que he seleccionado encuentro una conexión especialmente interesante. En uno de ellos puedo escuchar lo que dibujo y, en el otro, puedo ver lo que digo.
 
 ## Redescubriendo la hibridación. Caso 1
 
