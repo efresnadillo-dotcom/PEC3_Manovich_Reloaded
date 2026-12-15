@@ -191,7 +191,7 @@ Después de realizar esta práctica, ha cambiado mi manera de entender la relaci
 
 Para mí, el verdadero valor de estas dos obras reside tanto en las posibilidades que ofrece la tecnología como en las emociones que consigue despertar en las personas.
 
-En *Calzada de Voces*, me emociona pensar que algo tan personal como nuestra voz pueda formar parte de una creación colectiva y dejar huella en otras personas, incluso después de haber desaparecido.
+En *Calzada de Voces*, he llegado a la conclusión que algo tan personal como nuestra voz pueda formar parte de una creación colectiva y dejar huella en otras personas, incluso después de haber desaparecido.
 
 En *Musical Canvas*, he experimentado algo que no esperaba cuando comencé esta práctica.
 
@@ -255,6 +255,3 @@ Esta licencia permite compartir y adaptar el contenido, siempre que se reconozca
 - **Plantilla del repositorio.** Adaptada a partir del [repositorio original de Miguel Gea](https://github.com/mgea/PEC3_Manovich_Reloaded).
 
 Los materiales de terceros conservan sus respectivas condiciones de uso y quedan excluidos de la licencia general del ensayo.
-
-**Imagen de portada:** generada mediante inteligencia artificial
-con ChatGPT (OpenAI, 2026).
