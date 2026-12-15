@@ -10,6 +10,7 @@ Fecha: 14 de diciembre de 2026
 
 ![Musical Canvas y Calzada de Voces](./portada%20.png)
 
+
 ## Índice
 
 1. [Planteamiento](#planteamiento)
@@ -186,25 +187,74 @@ También encuentro cierta similitud con el paso de las generaciones. Creo que nu
 
 ## Conclusiones
 
-*En elaboración.*
+Después de realizar esta práctica, ha cambiado mi manera de entender la relación entre el arte y la tecnología. Considero que ambos pueden ir de la mano y que la tecnología es una herramienta más que cada artista puede utilizar según su criterio y sus inquietudes creativas.
+
+Para mí, el verdadero valor de estas dos obras reside tanto en las posibilidades que ofrece la tecnología como en las emociones que consigue despertar en las personas.
+
+En *Calzada de Voces*, me emociona pensar que algo tan personal como nuestra voz pueda formar parte de una creación colectiva y dejar huella en otras personas, incluso después de haber desaparecido.
+
+En *Musical Canvas*, he experimentado algo que no esperaba cuando comencé esta práctica.
+
+Si dentro de unos años vuelvo a encontrarme con el dibujo de aquella hamburguesa en un columpio, estoy convencido de que, además de recordar la sintonía de *Rugrats*, también recordaré la música que generó la versión pixelada. Fue una interpretación con la que realmente conecté y que me pareció un acierto.
+
+La tecnología difícilmente podía conocer los recuerdos de mi infancia, pero, curiosamente, ha conseguido formar parte de uno nuevo.
 
 ## Uso de inteligencia artificial
 
-Se ha utilizado ChatGPT como herramienta de apoyo para la selección
-de los casos, la búsqueda de fuentes y la generación
-de la imagen de portada.
+Se ha utilizado ChatGPT como herramienta de apoyo para la selección de los casos, la búsqueda de fuentes y la generación de la imagen de portada. También se ha utilizado en la organización del contenido y corrección de ortografía. 
+
 
 ## Referencias y bibliografía
 
-* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
+### Marco teórico
 
+- Manovich, L. [Lev]. (2013). *El software toma el mando* (Y. Garcia Porres, trad.). Editorial UOC.
+
+### Musical Canvas
+
+- Doury, S. [Simon]. (2024, 27 de marzo). *Musical Canvas* [Experimento interactivo]. Google Arts & Culture. [Consultar proyecto](https://artsandculture.google.com/experiment/musical-canvas/6AF2kMdrQhI4tQ?hl=es).
+
+### Calzada de Voces
+
+- Lozano-Hemmer, R. [Rafael]. (2026). *Voice Path (Calzada de Voces)* [Instalación audiovisual interactiva]. Museo de Arte Moderno, Ciudad de México. [Consultar proyecto](https://www.lozano-hemmer.com/voice_path.php).
+
+- Atelier Lozano-Hemmer. (s. f.). *Artist Biography*. [Consultar biografía](https://www.lozano-hemmer.com/bio.php).
+
+- portavoztv. (2012, 20 de abril). *Rafael Lozano-Hemmer entrevista* [Vídeo]. Entrevista realizada por Alejandro Cabrera. YouTube. [Ver entrevista](https://www.youtube.com/watch?v=IBL6imnolEk).
+
+### Recursos gráficos
+
+- Hamelin, J. [Jimmy]. (2026). *Calzada de Voces* [Fotografías]. Atelier Lozano-Hemmer. [Galería fotográfica](https://www.lozano-hemmer.com/voice_path.php).
+
+- Fresnadillo, E. [Emilio]. *Hamburguesa en un columpio* [Dibujo original realizado para un proyecto anterior y reproducido digitalmente en Musical Canvas].
+
+### Herramientas de inteligencia artificial
+
+- OpenAI. (2026). *ChatGPT* [Modelo de lenguaje de gran tamaño]. [https://chatgpt.com/](https://chatgpt.com/).
+
+### Recursos de apoyo
+
+- Gea, M. [Miguel]. (s. f.). *PEC3_Manovich_Reloaded* [Plantilla de repositorio]. GitHub. [Consultar repositorio original](https://github.com/mgea/PEC3_Manovich_Reloaded).
 
 ----
 
 ## Licencia
 
-Este trabajo se publica bajo licencia
-[Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+© 2026 Emilio Fresnadillo.
+
+Los contenidos originales de este ensayo se publican bajo una licencia [Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+
+Esta licencia permite compartir y adaptar el contenido, siempre que se reconozca su autoría y las obras derivadas se distribuyan bajo la misma licencia.
+
+### Créditos y recursos externos
+
+- **Ilustración de portada.** Generada mediante ChatGPT (OpenAI, 2026).
+- **Dibujo de la hamburguesa en un columpio.** Creación original de Emilio Fresnadillo.
+- **Musical Canvas.** Experimento de Simon Doury y Google Arts & Culture. Las capturas y composiciones musicales se incluyen con finalidad académica.
+- **Calzada de Voces.** Obra de Rafael Lozano-Hemmer. Fotografías de Jimmy Hamelin, procedentes de [Atelier Lozano-Hemmer](https://www.lozano-hemmer.com/voice_path.php). La web indica una licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es).
+- **Plantilla del repositorio.** Adaptada a partir del [repositorio original de Miguel Gea](https://github.com/mgea/PEC3_Manovich_Reloaded).
+
+Los materiales de terceros conservan sus respectivas condiciones de uso y quedan excluidos de la licencia general del ensayo.
 
 **Imagen de portada:** generada mediante inteligencia artificial
 con ChatGPT (OpenAI, 2026).
