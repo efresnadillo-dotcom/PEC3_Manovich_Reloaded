@@ -71,6 +71,24 @@ Si yo hubiera elegido la sintonía de *Rugrats* para acompañar el dibujo, habr�
 
 *Dibujo original de Emilio Fresnadillo, realizado para un trabajo anterior. Reproducción digital y pruebas de filtros. Música generada por [Musical Canvas](https://artsandculture.google.com/experiment/musical-canvas/6AF2kMdrQhI4tQ?hl=es), de Simon Doury (2024). Las impresiones sobre las tres versiones son personales.*
 
+### Musical Canvas bajo las gafas de Manovich
+
+En lugar de escribir notas sobre un pentagrama, puedo imaginar que cada trazo tiene un sonido, dependiendo de su dirección, su forma, su color o su grosor. Desde esta perspectiva, el pincel también podría convertirse en un instrumento musical y el lienzo en una especie de partitura.
+
+Como señala Manovich, la hibridación supone «el encuentro de diversas técnicas que anteriormente pertenecían a medios distintos» (Manovich, 2013, p. 201).
+
+Si hubiera decidido acompañar mi dibujo con la sintonía de *Rugrats*, estaría ante un ejemplo de multimedia. Habría elegido una canción que, por mis recuerdos y experiencias personales, considero que representa mi dibujo. Sin embargo, ambos elementos seguirían siendo independientes y podría cambiar la imagen sin que la música se viera afectada.
+
+En el caso de Musical Canvas, el proceso es diferente. Según la [documentación oficial de Google Arts & Culture](https://artsandculture.google.com/experiment/musical-canvas/6AF2kMdrQhI4tQ?hl=es), la herramienta utiliza Gemini para generar una descripción del dibujo y Lyria para generar la composición musical (Doury, 2024).
+
+Aquí es donde encuentro la relación con el concepto de **hibridación de medios** de Manovich. Una acción que tradicionalmente pertenece al ámbito de las artes visuales, como dibujar o aplicar un filtro, se convierte también en una manera de intervenir en la creación musical.
+
+Durante mi experimentación, me sorprendió especialmente la versión pixelada, ya que fue en la que percibí una mayor conexión entre el estilo visual y la música generada. Me resultó increíble comprobar cómo un mismo motivo, representado de diferentes maneras, podía dar lugar a interpretaciones musicales tan distintas.
+
+Sin embargo, sigo considerando que la propuesta de la inteligencia artificial es una interpretación subjetiva más. Puede acercarse a lo que imaginamos, pero difícilmente puede conocer todas las vivencias, emociones y recuerdos que hay detrás de una creación personal.
+
+Para mí, aquella hamburguesa en un columpio tenía un significado que iba mucho más allá de sus formas y colores. Tenía el sonido de mi infancia.
+
 ## Redescubriendo la hibridación. Caso 2
 
 ### Calzada de Voces
